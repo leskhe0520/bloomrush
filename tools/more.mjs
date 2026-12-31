@@ -1,0 +1,19 @@
+// 101~2000단계. 씨앗으로 모양과 목표를 짓고, 컴퓨터가 단계마다 여러 판을 두어 본 결과로 움직임 수와 별 기준을 정한다
+// node tools/more.mjs [처음 끝]  → web/more.json : [색, 모양, 목표, 놓을 것, 순하게, 수, 별1, 별2, 어려움] 또는 [상대, 초]
+import{Engine,Bot,rng}from'../web/engine.js';import{MASK,PAT,make,soften}from'../web/levelkit.js';import{readFileSync,writeFileSync,existsSync}from'fs';import{Worker,isMainThread,parentPort,workerData}from'worker_threads';
+const F=new URL('../web/more.json',import.meta.url);
+// 열 단계마다 물결처럼 쉬움과 어려움이 오간다
+const WAVE=[.95,.86,.80,.84,.74,.92,.80,.62,.70,0];
+export function plan(i){const r=rng(i*7919+13),R=n=>r()*n|0,pick=a=>a[R(a.length)],k=i%10,vol=i/100|0,M=Object.keys(MASK),P=Object.keys(PAT).filter(x=>x!='all'&&x!='check');if(k==9)return{duel:[(i/10|0)*3%7,[60,60,75,90][R(4)]]};
+  const n=r()<.55?5:6,mk=k==0?'o':pick(M),g={},p={},col=(c,a)=>{const s=new Set;while(s.size<c)s.add(R(n));for(const x of s)g['c'+x]=a},T=['frost','stone','relic','shade','color','mix','score'];const t=T[(i+vol*3+(i/10|0)*2)%7];
+  if(t=='color')col(1+R(3),18+R(5)*4);if(t=='score')g.score=6000+R(9)*1000;if(t=='frost'){g.frost=1;p['f'+(r()<.45?2:1)]=pick(P);if(r()<.35)p.s=pick(P)}if(t=='stone'){g.stone=true;p[r()<.35?'S':'s']=pick(P);if(r()<.35)p.f1=pick(P)}if(t=='relic'){const c=2+R(4);g.relic=c;p.r=[c,1+R(2)];const e=pick(['s','c','f1','x',null]);if(e)p[e]=pick(P)}if(t=='shade'){g.shade=true;p.x=pick(['row1','four','pair','foot','trio','cor','dots']);if(r()<.4)p.f1=pick(P)}
+  if(t=='mix'){const a=pick(['frost','stone']),b=pick(['relic','color','shade']);if(a=='frost'){g.frost=1;p.f1=pick(P)}else{g.stone=true;p.s=pick(P)}if(b=='relic'){g.relic=2;p.r=[2,2]}else if(b=='color')col(1,20);else{g.shade=true;p.x=pick(['row1','pair','foot'])}}
+  return{l:[n,mk,g,p]}}
+const opt=(l,seed,m)=>({seed,colors:l.n,lay:l.lay,frost:l.frost,goals:l.g,relics:l.rel,moves:m});
+const play=(l,seed,m)=>{const e=new Engine(opt(l,seed,m)),b=new Bot(e,{eye:.7,lo:0,hi:.02},seed+5);let n=0;while(!e.over&&n<60000&&e.used<(m==null?62:140)){e.tick();n++;e.ev.length=0;if(!e.busy)b.step(1);if(m==null&&e.goalsMet())return[e.used,e.score]}return[e.over=='win'?e.used:999,e.score,e.over]};
+const good=l=>{const L=l.lay;if((L.match(/#/g)||[]).length>22)return false;if(l.g.stone&&!/[sS]/.test(L))return false;if(l.g.shade&&!/x/.test(L))return false;if(l.g.frost&&!/[12]/.test(l.frost||''))return false;if(l.rel&&(L.match(/r/g)||[]).length<l.rel[1])return false;return(L.match(/[.r]/g)||[]).length>26};
+export function build(i){for(let t=0;t<40;t++){const q=plan(i+t*100000);if(q.duel)return q.duel;const P=WAVE[i%10],cap=P<.72?32:27;let l0;try{l0=make(q.l)}catch{continue}const vs=soften(l0);for(let s=0;s<vs.length;s++){const l=vs[s];if(!good(l))continue;const T=18,u=[];let slow=0;for(let k=0;k<T;k++){u.push(play(l,k*13+i,null)[0]);if(u[k]==999&&++slow>T*(1-P)+1)break}if(slow>T*(1-P)+1)continue;u.sort((a,b)=>a-b);let m=u[Math.min(T-1,Math.floor(P*T))]+1;if(m>cap+1)continue;m=Math.max(9,m);
+      const r=Array.from({length:14},(_,k)=>play(l,k*17+i+999,m)),w=r.filter(x=>x[2]=='win').map(x=>x[1]).sort((a,b)=>a-b);if(w.length<5)m+=2;const rd=x=>Math.round(x/500)*500;let a=rd(w[Math.floor(w.length*.35)]||4000),b=rd(w[Math.floor(w.length*.78)]||8000);if(b<=a)b=a+1000;return[...q.l,s,m,a,b,...(P<.72?[1]:[])]}}throw Error('못 지음 '+i)}
+if(!isMainThread){for(const i of workerData)parentPort.postMessage([i,build(i)])}
+else if(process.argv[1].endsWith('more.mjs')){const a=+(process.argv[2]||101)-1,b=+(process.argv[3]||2000),out=existsSync(F)?JSON.parse(readFileSync(F)):[];const J=[[],[]];let k=0;for(let i=a;i<b;i++)if(!out[i-100])J[k++%2].push(i);let left=k,t0=Date.now();const save=()=>writeFileSync(F,'['+out.map(x=>JSON.stringify(x??null)).join(',\n')+']\n');
+  for(const j of J)if(j.length)new Worker(new URL(import.meta.url),{workerData:j}).on('message',([i,l])=>{out[i-100]=l;if(--left%50==0){save();console.log(left,'남음',Math.round((Date.now()-t0)/1000)+'초')}})}

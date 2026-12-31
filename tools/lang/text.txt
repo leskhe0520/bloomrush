@@ -1,0 +1,577 @@
+블룸러쉬¦Bloom Rush¦ブルームラッシュ¦花朵冲刺¦Bloom Rush
+모험¦Adventure¦冒険¦冒险¦Aventura
+60초 러쉬¦60s Rush¦60秒ラッシュ¦60秒冲刺¦Rush 60 s
+오늘의 도전¦Daily¦今日の挑戦¦每日挑战¦Reto diario
+멀리서 함께¦Online¦オンライン¦联机¦En línea
+주소로 초대, 8명까지¦Invite by link, up to 8¦リンクで招待、8人まで¦链接邀请，最多8人¦Invita con un enlace, hasta 8
+겨루기¦Duel¦対戦¦对决¦Duelo
+일곱 꽃과 한 판¦Seven flower rivals¦7人の花と勝負¦七位花朵对手¦Siete flores rivales
+둘이서¦Two players¦ふたりで¦双人¦Dos jugadores
+한 기기에서 나란히¦Same device¦1台で並んで¦同一台设备¦En un dispositivo
+클래식¦Classic¦クラシック¦经典¦Clásico
+배우기¦Learn¦学ぶ¦教程¦Aprender
+쉬엄쉬엄¦Relax¦のんびり¦悠闲¦Relax
+기록¦Records¦記録¦记录¦Récords
+상점¦Shop¦ショップ¦商店¦Tienda
+설정¦Settings¦設定¦设置¦Ajustes
+홈 화면에 설치하기¦Install on home screen¦ホーム画面に追加¦安装到主屏幕¦Instalar en inicio
+뒤로¦Back¦戻る¦返回¦Atrás
+메뉴¦Menu¦メニュー¦菜单¦Menú
+귀띔¦Hint¦ヒント¦提示¦Pista
+한마디¦Say something¦ひとこと¦快捷发言¦Decir algo
+닫기¦Close¦閉じる¦关闭¦Cerrar
+모두 깼어요¦All clear¦全クリア¦全部通关¦Todo superado
+{0}단계¦Level {0}¦ステージ {0}¦第{0}关¦Nivel {0}
+최고 {0}¦Best {0}¦最高 {0}¦最高 {0}¦Mejor {0}
+빠르게, 더 빠르게¦Fast, then faster¦速く、もっと速く¦快，再快一点¦Rápido, más rápido
+{0}일째¦Day {0}¦{0}日目¦第{0}天¦Día {0}
+모두가 같은 판¦Same board for all¦みんな同じ盤面¦人人同一盘¦Igual para todos
+이어 하기¦Resume¦続きから¦继续上次¦Continuar
+막힐 때까지¦Until you’re stuck¦手詰まりまで¦直到无步可走¦Hasta quedarte sin jugadas
+앞 단계를 먼저 깨 주세요¦Clear the earlier level first¦先に前のステージをクリアしてください¦请先通过前面的关卡¦Supera antes el nivel anterior
+잠깐 쉼¦Paused¦ひと休み¦暂停¦Pausa
+계속하기¦Resume¦続ける¦继续¦Seguir
+처음부터 다시¦Start over¦最初からやり直す¦重新开始¦Empezar de nuevo
+방에서 나가기¦Leave room¦部屋を出る¦离开房间¦Salir de la sala
+지도로¦Map¦マップへ¦返回地图¦Mapa
+그만하기¦Quit¦やめる¦退出¦Salir
+느긋해요¦Easygoing¦のんびり屋¦慢悠悠¦Tranquila
+차분해요¦Calm¦落ち着き派¦很沉稳¦Serena
+야무져요¦Steady¦しっかり者¦很能干¦Constante
+날쌔요¦Quick¦すばやい¦很敏捷¦Ágil
+매서워요¦Sharp¦手ごわい¦很犀利¦Aguda
+불같아요¦Fiery¦燃える闘志¦火力全开¦Ardiente
+빈틈없어요¦Flawless¦すきがない¦滴水不漏¦Impecable
+셋까지 함께 부를 수 있어요.¦Invite up to three rivals at once.¦一度に3人まで呼べます。¦最多可同时邀请三位对手。¦Puedes retar hasta a tres a la vez.
+시간¦Time¦時間¦时间¦Tiempo
+{0}초¦{0}s¦{0}秒¦{0}秒¦{0} s
+방해¦Attacks¦おじゃま¦干扰¦Ataques
+없이¦Off¦なし¦无¦No
+시작하기¦Start¦はじめる¦开始¦Empezar
+셋까지 고를 수 있어요¦Pick up to three¦選べるのは3人まで¦最多选三位¦Elige hasta tres
+기기를 사이에 두고 마주 앉으세요. 폰을 세우면 위쪽 판이 거꾸로 놓이고, 눕히면 나란히 놓여요. 둘이 동시에 밀 수 있어요.¦Sit facing each other with the device between you. Upright, the top board is flipped; on its side, the boards sit next to each other. You can both swipe at once.¦端末をはさんで向かい合って座りましょう。縦に置くと上の盤面が逆さになり、横に置くと左右に並びます。ふたり同時に操作できます。¦把设备放在两人中间，面对面坐下。竖放时上方棋盘会倒转，横放时左右并排。两人可以同时滑动。¦Sentaos frente a frente con el dispositivo en medio. En vertical, el tablero de arriba sale invertido; en horizontal, quedan uno al lado del otro. Podéis jugar a la vez.
+다음 판부터 모두 바뀌어요¦Everything updates from the next game¦次のゲームからすべて切り替わります¦下一局起全部生效¦Todo cambiará en la próxima partida
+어서 오세요!¦Welcome!¦ようこそ！¦欢迎！¦¡Te damos la bienvenida!
+배우고 시작하기¦Teach me first¦学んでから始める¦先学再玩¦Aprender primero
+바로 놀기¦Just play¦すぐに遊ぶ¦直接开玩¦Jugar ya
+서리¦Frost¦霜¦冰霜¦Escarcha
+바위¦Rocks¦岩¦岩石¦Rocas
+꽃병¦Vases¦花びん¦花瓶¦Vasijas
+가시¦Thorns¦トゲ¦荆棘¦Espinas
+점수¦Score¦スコア¦得分¦Puntos
+빨강¦Red¦赤¦红方¦Rojo
+파랑¦Blue¦青¦蓝方¦Azul
+남은 시간¦Time left¦残り時間¦剩余时间¦Tiempo
+남은 수¦Moves left¦残り手数¦剩余步数¦Jugadas
+h:단계¦Level¦レベル¦等级¦Nivel
+목표¦Goal¦目標¦目标¦Objetivo
+러쉬¦Rush¦ラッシュ¦冲刺¦Rush
+다음 단계¦Next level¦次のステージ¦下一关¦Siguiente nivel
+숨을 고르며 천천히¦Take your time¦ひと息ついて、ゆっくり¦深呼吸，慢慢来¦Respira y sin prisa
+꽃삽¦Trowel¦スコップ¦花铲¦Pala
+맞바꾸기¦Swap¦入れ替え¦交换¦Cambio
+이웃한 두 칸을 아무렇게나 바꿔요¦Swaps any two neighbours¦となり合う2マスを自由に入れ替えます¦任意交换相邻的两格¦Cambia dos casillas vecinas cualesquiera
+섞기¦Shuffle¦シャッフル¦洗牌¦Mezclar
+판을 새로 섞어요¦Shuffles the board¦盤面を混ぜ直します¦重新打乱棋盘¦Mezcla el tablero
+판이 멈춘 다음에 쓸 수 있어요¦Wait for the board to settle¦盤面が止まってから使えます¦请等棋盘静止后再用¦Espera a que el tablero se detenga
+바꿀 두 칸을 차례로 누르거나 미세요¦Tap two neighbours, or swipe¦となり合う2マスを順にタップするか、スワイプ¦依次点两格，或直接滑动¦Toca dos casillas vecinas o desliza
+좋아요!¦Nice!¦いいね！¦不错！¦¡Bien!
+멋져요!¦Great!¦すてき！¦漂亮！¦¡Genial!
+눈부셔요!¦Dazzling!¦まばゆい！¦耀眼！¦¡Deslumbrante!
+찬란해요!¦Brilliant!¦きらめき！¦璀璨！¦¡Brillante!
+전설이에요!¦Legendary!¦伝説！¦传奇！¦¡Legendario!
+꽃폭풍!¦Petal storm!¦花あらし！¦花瓣风暴！¦¡Tormenta de pétalos!
+무지개꽃 폭주!¦Rainbow storm!¦虹の花暴走！¦彩虹花风暴！¦¡Tormenta arcoíris!
+대폭발!¦Big bang!¦大爆発！¦大爆炸！¦¡Gran explosión!
+세 갈래 바람!¦Triple breeze!¦三連そよ風！¦三重微风！¦¡Triple brisa!
+십자 바람!¦Cross breeze!¦十字そよ風！¦十字微风！¦¡Brisa en cruz!
+꽃병 발견!¦Vase found!¦花びん発見！¦发现花瓶！¦¡Vasija!
+러쉬!¦RUSH!¦ラッシュ！¦冲刺！¦¡RUSH!
+빠르기 +{0}¦Speed +{0}¦スピード +{0}¦速度 +{0}¦Velocidad +{0}
+시간 끝!¦Time’s up!¦タイムアップ！¦时间到！¦¡Tiempo!
+{0}단계!¦Level {0}!¦レベル{0}！¦{0}级！¦¡Nivel {0}!
+둘 곳이 없어 판을 섞었어요¦No moves left, so the board was shuffled¦動かせる所がないので混ぜ直しました¦无步可走，已重新打乱¦No quedaban jugadas: tablero mezclado
+마지막 러쉬!¦Last rush!¦ラストラッシュ！¦最后冲刺！¦¡Último rush!
+시작!¦Go!¦スタート！¦开始！¦¡Ya!
+모두¦All¦すべて¦全部¦Todo
+{0}단계 · 겨루기¦Level {0} · Duel¦ステージ {0} · 対戦¦第{0}关 · 对决¦Nivel {0} · Duelo
+{0}초 동안 더 높은 점수를 내면 이겨요.¦Outscore your rival in {0} seconds.¦{0}秒間でより高いスコアを出せば勝ちです。¦在{0}秒内得分更高者获胜。¦Gana quien puntúe más en {0} segundos.
+어려운 단계¦Hard level¦むずかしいステージ¦困难关卡¦Nivel difícil
+{0}수 안에 해내세요.¦You have {0} moves.¦{0}手以内で達成しましょう。¦请在{0}步内完成。¦Tienes {0} jugadas.
+최고 {0}점¦Best: {0}¦ベスト {0}点¦最高{0}分¦Récord: {0}
+시작¦Start¦スタート¦开始¦Empezar
+이겼어요!¦You win!¦勝利！¦你赢了！¦¡Has ganado!
+아쉬워요!¦So close!¦惜しい！¦真可惜！¦¡Casi!
+모험을 모두 마쳤어요!¦Adventure complete!¦冒険をすべてクリア！¦冒险全部通关！¦¡Aventura completada!
+해냈어요!¦You did it!¦やったね！¦成功了！¦¡Conseguido!
+조금 모자랐어요¦Not quite¦あと少しでした¦还差一点¦Por poco
+남은 목표예요.¦This is what was left.¦残っている目標です。¦这是剩下的目标。¦Esto es lo que faltaba.
+5수 더 두기¦5 more moves¦あと5手続ける¦再走5步¦5 jugadas más
+다시 하기¦Try again¦もう一度¦再试一次¦Reintentar
+이웃한 꽃을 밀어 같은 꽃 셋을 이으세요¦Swipe neighbouring flowers to line up three alike¦となりの花とスワイプで入れ替え、同じものを3つ並べましょう¦滑动交换相邻花朵，让三朵相同的连成一线¦Desliza flores vecinas para alinear tres iguales
+서리 위에서 꽃을 이으면 얼음이 녹아요. 두꺼운 서리는 두 번!¦Match flowers on frost to melt it. Thick frost takes two!¦霜の上で花をつなげると溶けます。厚い霜は2回！¦在冰霜上消除花朵就能融冰。厚冰要两次！¦Une flores sobre la escarcha para derretirla. ¡La gruesa necesita dos veces!
+바위는 바로 옆에서 꽃을 이으면 부서져요¦Match flowers right beside a rock to break it¦岩のすぐとなりで花をつなげると壊れます¦在岩石旁边消除花朵就能击碎它¦Une flores justo al lado de una roca para romperla
+꽃병을 맨 아래까지 내려보내세요. 꽃병 아래의 꽃을 없애면 내려가요¦Bring vases to the bottom. Clear the flowers beneath them¦花びんをいちばん下まで運びましょう。下の花を消すと下がります¦把花瓶送到最底部。消除它下方的花朵就会下落¦Lleva las vasijas hasta abajo. Elimina las flores que tienen debajo
+가시는 매 수마다 번져요. 옆에서 꽃을 이으면 사라져요¦Thorns spread every move. Match beside them to clear them¦トゲは1手ごとに広がります。となりで花をつなげると消えます¦荆棘每一步都会蔓延。在旁边消除花朵就能清除¦Las espinas se extienden en cada jugada. Une flores a su lado para borrarlas
+새 기록이에요!¦New record!¦新記録！¦新纪录！¦¡Nuevo récord!
+더 둘 곳이 없어요¦No more moves¦もう動かせません¦无步可走¦No quedan jugadas
+{0}단계까지¦Reached level {0}¦レベル{0}まで到達¦到达{0}级¦Llegaste al nivel {0}
+오늘 내 최고 {0}점¦Today’s best: {0}¦今日のベスト {0}点¦今日最高{0}分¦Mejor de hoy: {0}
+{0}일째 이어 가는 중¦{0}-day streak¦{0}日連続¦连续{0}天¦Racha de {0} {0#día#días}
+블룸러쉬 오늘의 도전 {0}: {1}점 {2}¦Bloom Rush Daily {0}: {1} points {2}¦ブルームラッシュ 今日の挑戦 {0}：{1}点 {2}¦花朵冲刺 每日挑战 {0}：{1}分 {2}¦Bloom Rush, reto diario {0}: {1} puntos {2}
+나¦You¦あなた¦我¦Tú
+{0}등이에요¦You placed #{0}¦{0}位でした¦你是第{0}名¦Quedaste n.º {0}
+비겼어요!¦It’s a draw!¦引き分け！¦平局！¦¡Empate!
+{0} 승리!¦{0} wins!¦{0}の勝ち！¦{0}获胜！¦¡Gana {0}!
+이은 꽃¦Flowers¦花¦消除花朵¦Flores
+최고 연쇄¦Best chain¦最高連鎖¦最高连锁¦Mejor cadena
+특수 꽃¦Specials¦特別な花¦特殊花朵¦Especiales
+합치기¦Combos¦合体¦合体¦Combos
+한 번 더¦Play again¦もう1回¦再来一局¦Otra vez
+자랑하기¦Share¦シェア¦分享¦Compartir
+처음으로¦Home¦ホームへ¦返回主页¦Inicio
+복사했어요. 붙여 넣어 보내세요.¦Copied. Paste it to share.¦コピーしました。貼り付けて送ってください。¦已复制，粘贴即可发送。¦Copiado. Pégalo para compartirlo.
+첫 손길¦First touch¦はじめの一手¦第一步¦Primer toque
+밀어서 셋을 잇기¦Swipe to match three¦スワイプで3つつなげる¦滑动连成三个¦Desliza y une tres
+안녕하세요, 저는 모닝이에요. 블룸러쉬는 이웃한 두 꽃을 맞바꿔 같은 꽃을 셋 넘게 잇는 놀이예요.¦Hi, I’m Glory. In Bloom Rush you swap two neighbouring flowers to line up three or more of a kind.¦こんにちは、モーニです。ブルームラッシュは、となり合う2つの花を入れ替えて、同じ花を3つ以上つなげるゲームです。¦你好，我是小牵。在花朵冲刺里，交换相邻的两朵花，让三朵以上相同的花朵连成一线。¦Hola, soy Campi. En Bloom Rush cambias dos flores vecinas para alinear tres o más iguales.
+빛나는 장미를 위로 밀어 보세요. 가로로 셋이 이어져요.¦Swipe the glowing rose up. Three will line up in a row.¦光っているバラを上へスワイプしてください。横に3つ並びます。¦把发光的玫瑰向上滑。横向就会连成三朵。¦Desliza hacia arriba la rosa que brilla. Quedarán tres en fila.
+이어진 꽃은 사라지고, 위의 꽃이 내려와 빈자리를 채워요. 이어지지 않는 꽃은 밀어도 제자리로 돌아와요.¦Matched flowers vanish and the ones above fall into place. If a swap makes no match, the flowers slide back.¦つながった花は消え、上の花が落ちてすき間をうめます。つながらない入れ替えは元に戻ります。¦连成的花朵会消失，上方的花朵落下填补空位。如果没有连成，花朵会滑回原位。¦Las flores unidas desaparecen y las de arriba caen en su lugar. Si el cambio no une nada, vuelven a su sitio.
+이제 마음대로 세 번 이어 보세요.¦Now make any three matches.¦では、好きなように3回つなげてみましょう。¦现在随意消除三次吧。¦Ahora haz tres uniones como quieras.
+바람꽃¦Breeze flower¦そよ風の花¦微风花¦Flor brisa
+넷을 한 줄로¦Four in a line¦4つを1列に¦四个连成一线¦Cuatro en línea
+같은 꽃 넷을 한 줄로 이으면 바람꽃이 생겨요. 장미를 위로 밀어 보세요.¦Line up four of a kind to make a breeze flower. Swipe the rose up.¦同じ花を4つ1列につなげると、そよ風の花ができます。バラを上へスワイプしてください。¦四朵相同花朵连成一线，就会生成微风花。把玫瑰向上滑。¦Alinea cuatro iguales y crearás una flor brisa. Desliza la rosa hacia arriba.
+가로로 이으면 가로 바람, 세로로 이으면 세로 바람이에요. 양 끝의 화살표가 터질 방향을 알려 줘요.¦A horizontal match makes a horizontal breeze, a vertical match a vertical one. The arrows show which way it fires.¦横につなげると横のそよ風、縦につなげると縦のそよ風になります。両端の矢印が弾ける方向です。¦横着连成横向微风，竖着连成纵向微风。两端的箭头表示发射方向。¦Si unes en horizontal, la brisa es horizontal; si unes en vertical, vertical. Las flechas indican hacia dónde dispara.
+바람꽃도 같은 색과 이으면 한 줄을 통째로 쓸어 버려요. 터뜨려 보세요.¦Match a breeze flower with its own colour and it sweeps the whole line. Set it off!¦そよ風の花を同じ色とつなげると、1列をまるごと消します。弾けさせてみましょう。¦微风花与同色花朵相连，就会扫清一整行。引爆它吧！¦Une la flor brisa con las de su color y barrerá toda la línea. ¡Actívala!
+이번에는 직접 바람꽃을 하나 만들어 보세요. 둘 둘 사이에 하나를 끼우면 돼요.¦Now make a breeze flower yourself. Slip one flower between two pairs.¦今度は自分でそよ風の花を作ってみましょう。2つと1つの間に1つはさめばできます。¦这次自己做一朵微风花。把一朵花插进同色花朵的空位即可。¦Ahora crea tú una flor brisa. Mete una flor en el hueco entre las iguales.
+폭죽꽃¦Burst flower¦花火の花¦爆竹花¦Flor bomba
+ㄱ, ㄴ, ㅗ 모양으로¦L and T shapes¦L字やT字で¦L形或T形¦En forma de L o T
+가로와 세로가 만나는 모양으로 다섯을 이으면 폭죽꽃이 생겨요. 장미를 왼쪽으로 밀어 보세요.¦Join five where a row meets a column to make a burst flower. Swipe the rose left.¦縦と横が交わる形で5つつなげると、花火の花ができます。バラを左へスワイプしてください。¦横竖相交连成五朵，就会生成爆竹花。把玫瑰向左滑。¦Une cinco donde se cruzan una fila y una columna y crearás una flor bomba. Desliza la rosa a la izquierda.
+폭죽꽃은 둘레 두 칸까지 마름모꼴로 터뜨려요. 바위나 서리가 뭉친 곳에 좋아요.¦A burst flower clears a diamond shape two cells wide. It’s great on clusters of rocks or frost.¦花火の花は、まわり2マスをひし形に消します。岩や霜が集まった場所にぴったりです。¦爆竹花会以菱形炸开周围两格。适合用在岩石或冰霜密集处。¦La flor bomba despeja un rombo de dos casillas alrededor. Ideal donde se juntan rocas o escarcha.
+터뜨려 보세요.¦Set it off.¦弾けさせてみましょう。¦引爆它吧。¦Actívala.
+무지개꽃¦Rainbow flower¦虹の花¦彩虹花¦Flor arcoíris
+다섯을 한 줄로¦Five in a line¦5つを1列に¦五个连成一线¦Cinco en línea
+다섯을 한 줄로 이으면 가장 귀한 무지개꽃이 생겨요. 장미를 위로 밀어 보세요.¦Five in a line makes the rarest piece, a rainbow flower. Swipe the rose up.¦5つを1列につなげると、いちばん貴重な虹の花ができます。バラを上へスワイプしてください。¦五朵连成一线，会生成最珍贵的彩虹花。把玫瑰向上滑。¦Cinco en línea crean la pieza más valiosa: la flor arcoíris. Desliza la rosa hacia arriba.
+무지개꽃은 색이 없어서 어떤 꽃과도 바꿀 수 있어요. 바꾼 꽃과 같은 색이 판에서 모두 사라져요.¦A rainbow flower has no colour, so it swaps with any flower. Every flower of that colour disappears.¦虹の花には色がないので、どの花とも入れ替えられます。入れ替えた花と同じ色が、盤面からすべて消えます。¦彩虹花没有颜色，可以和任何花朵交换。与它交换的那种颜色会全部消失。¦La flor arcoíris no tiene color, así que se cambia con cualquier flor. Desaparecen todas las de ese color.
+판에 가장 많은 색, 또는 목표에 있는 색과 바꾸는 것이 요령이에요.¦The trick: swap it with the most common colour, or with one you need for a goal.¦いちばん多い色か、目標にある色と入れ替えるのがコツです。¦诀窍是与数量最多的颜色，或目标所需的颜色交换。¦El truco: cámbialo por el color más abundante o por uno que pida el objetivo.
+섞으면 두 배¦Better together¦合わせて倍増¦合体更强¦Mejor juntas
+특수 꽃끼리 합치기¦Combine special flowers¦特別な花どうしを合体¦合并特殊花朵¦Combina flores especiales
+특수 꽃 둘이 붙어 있으면 색이 달라도 바꿀 수 있어요. 바람과 바람는 십자로 터져요.¦Two special flowers side by side can swap even if their colours differ. Two breezes blast a cross.¦特別な花がとなり合っていれば、色が違っても入れ替えられます。そよ風どうしは十字に弾けます。¦两朵特殊花朵相邻时，颜色不同也能交换。两朵微风会十字引爆。¦Dos flores especiales juntas se pueden cambiar aunque sean de distinto color. Dos brisas soplan en cruz.
+바람과 폭발은 가로 세 줄과 세로 세 줄을 쓸어요.¦A breeze and a burst sweep three rows and three columns.¦そよ風と花火は、横3列と縦3列を消します。¦微风加爆破会扫清三行三列。¦Brisa y bomba barren tres filas y tres columnas.
+무지개꽃과 바람을 합치면 그 색이 모두 바람으로 바뀌어 한꺼번에 터져요!¦Rainbow flower plus breeze turns every flower of that colour into a breeze, and they all fire at once!¦虹の花とそよ風を合わせると、その色がすべてそよ風に変わって一気に弾けます！¦彩虹花加微风，会把那种颜色全部变成微风并一起引爆！¦Arcoíris y brisa: ¡todas las flores de ese color se vuelven brisas y estallan a la vez!
+무지개꽃 둘을 합치면 판이 통째로 터지는 꽃폭풍이에요.¦Two rainbow flowers make a petal storm that clears the whole board.¦虹の花を2つ合わせると、盤面がまるごと弾ける花あらしです。¦两朵彩虹花合并就是花瓣风暴，清空整个棋盘。¦Dos flores arcoíris forman una tormenta de pétalos que despeja todo el tablero.
+그래서 특수 꽃이 생기면 바로 쓰지 말고, 곁에 하나 더 만들어 합칠 수 있는지 먼저 살펴보세요.¦So don’t spend a special flower right away. First see if you can make another one beside it.¦だから特別な花ができてもすぐ使わず、となりにもう1つ作って合わせられないか、まず探してみましょう。¦所以有了特殊花朵先别急着用，看看能不能在旁边再做一朵来合并。¦Por eso no gastes enseguida una flor especial: mira antes si puedes crear otra a su lado.
+연쇄의 비밀¦Secrets of chains¦連鎖のひみつ¦连锁的秘密¦El secreto de las cadenas
+아래를 건드리면 위가 움직인다¦Move the bottom, shift the top¦下を動かせば上が動く¦牵动下方，上方皆动¦Toca abajo y se mueve arriba
+떨어진 꽃이 또 이어지면 연쇄예요. 연쇄가 길수록 점수가 몇 배로 커져요.¦When falling flowers match again, that’s a chain. The longer the chain, the bigger the score multiplier.¦落ちてきた花がまたつながると連鎖です。連鎖が長いほど、スコアが何倍にもなります。¦落下的花朵再次连成就是连锁。连锁越长，得分倍数越高。¦Si las flores que caen vuelven a unirse, es una cadena. Cuanto más larga, más se multiplican los puntos.
+아래쪽에서 이으면 위의 꽃이 많이 움직여 연쇄가 잘 나요. 위쪽에서 이으면 판이 그대로라 다음 수를 계산하기 좋아요.¦Matching low moves many flowers, so chains come easily. Matching high leaves the board as it is, so you can plan ahead.¦下のほうでつなげると上の花がたくさん動き、連鎖が起きやすくなります。上のほうなら盤面があまり変わらず、次の手を読みやすくなります。¦在下方消除会带动许多花朵，更容易连锁。在上方消除棋盘变化小，方便规划下一步。¦Unir abajo mueve muchas flores y facilita las cadenas. Unir arriba apenas cambia el tablero y te deja planear.
+아래쪽 세 줄에서 두 번 이어 보세요.¦Make two matches in the bottom three rows.¦下の3段で2回つなげてみましょう。¦在最下面三行消除两次。¦Haz dos uniones en las tres filas de abajo.
+빨리 찾는 눈¦A quick eye¦すばやく見つける目¦快速发现¦Ojo rápido
+두 가지 모양만 외우기¦Just two shapes to learn¦覚える形は2つだけ¦只需记住两种形状¦Solo dos formas que recordar
+둘 수 있는 자리는 딱 두 모양이에요. 첫째는 나란한 둘과, 그 끝에서 한 칸 비켜선 하나.¦Every match starts from one of two shapes. The first: a pair, with a third flower one step off its end.¦つなげられる形は2つだけ。1つめは、並んだ2つと、その先で1マスずれた1つ。¦能消除的只有两种形状。第一种：相邻的一对，加上末端错开一格的一朵。¦Toda unión parte de una de dos formas. La primera: una pareja y una tercera flor desviada una casilla en su extremo.
+둘째는 한 칸 건너 둘과, 그 사이에서 비켜선 하나예요.¦The second: two flowers with a gap, and a third just off that gap.¦2つめは、1マスあけた2つと、その間でずれた1つです。¦第二种：中间隔一格的两朵，加上空位旁边的一朵。¦La segunda: dos flores con un hueco y otra justo al lado del hueco.
+판 전체를 훑지 말고 한 가지 색만 골라 나란한 둘을 찾으세요. 눈이 훨씬 덜 바빠요.¦Don’t scan the whole board. Pick one colour and look for pairs. It’s much easier on the eyes.¦盤面全体を見渡すより、1色だけ選んで並んだ2つを探しましょう。ずっと楽に見つかります。¦别扫视整个棋盘。选定一种颜色，寻找相邻的一对，眼睛会轻松很多。¦No recorras todo el tablero. Elige un color y busca parejas: cansa mucho menos la vista.
+연습해 볼까요? 다섯 번 이어 보세요.¦Ready to practise? Make five matches.¦練習しましょう。5回つなげてみてください。¦来练习一下？请消除五次。¦¿Practicamos? Haz cinco uniones.
+빠르게 이어 불붙이기¦Match fast, catch fire¦すばやくつなげて燃え上がる¦快速消除，燃起来¦Une rápido y enciéndete
+60초 러쉬와 겨루기에는 러쉬 막대가 있어요. 쉬지 않고 이으면 차오르고, 쉬면 조금씩 줄어요.¦60s Rush and duels have a rush bar. It fills as you keep matching and slowly drains when you stop.¦60秒ラッシュと対戦にはラッシュゲージがあります。つなげ続けるとたまり、休むと少しずつ減ります。¦60秒冲刺和对决中有冲刺条。连续消除会充满，停下就慢慢减少。¦El Rush 60 s y los duelos tienen una barra de rush. Se llena si no paras de unir y baja poco a poco si te detienes.
+가득 차면 8초 동안 러쉬! 점수가 두 배가 되고, 이을 때마다 둘레의 꽃도 덩달아 터져요.¦Fill it for 8 seconds of Rush! Scores double, and flowers around each match blow up too.¦満タンになると8秒間ラッシュ！スコアが2倍になり、つなげるたびにまわりの花も弾けます。¦充满后进入8秒冲刺！得分翻倍，每次消除还会连带炸开周围的花朵。¦Al llenarse, ¡8 segundos de Rush! Los puntos se duplican y cada unión hace estallar también las flores de alrededor.
+위의 꽃이 터지고 떨어지는 동안에도 멈춰 있는 꽃은 움직일 수 있어요. 기다리지 말고 다른 곳을 이으세요.¦Even while flowers burst and fall, you can move the ones at rest. Don’t wait: match somewhere else.¦花が弾けて落ちている間も、止まっている花は動かせます。待たずに別の場所をつなげましょう。¦花朵爆开下落时，静止的花朵仍可移动。别等，去别处继续消除。¦Mientras unas flores estallan y caen, puedes mover las que están quietas. No esperes: une en otra parte.
+러쉬를 한 번 일으켜 보세요.¦Try to trigger one Rush.¦ラッシュを1回起こしてみましょう。¦试着触发一次冲刺。¦Intenta activar un Rush.
+가로막는 것들 치우기¦Clearing obstacles¦じゃまものを片づける¦清除障碍¦Quitar obstáculos
+서리는 그 위에서 꽃을 이으면 녹아요. 두꺼운 서리는 두 번 녹여야 해요.¦Match flowers on top of frost to melt it. Thick frost must be melted twice.¦霜は、その上で花をつなげると溶けます。厚い霜は2回溶かします。¦在冰霜上消除花朵就能融化它。厚冰需要融化两次。¦La escarcha se derrite al unir flores encima. La gruesa hay que derretirla dos veces.
+바위는 움직일 수 없지만, 바로 옆에서 꽃을 이으면 부서져요.¦Rocks can’t be swapped, but a match right beside them breaks them.¦岩は動かせませんが、すぐとなりで花をつなげると壊れます。¦岩石不能移动，但在旁边消除花朵就能击碎。¦Las rocas no se pueden mover, pero se rompen al unir flores justo a su lado.
+꽃병과 가시¦Vases and thorns¦花びんとトゲ¦花瓶与荆棘¦Vasijas y espinas
+내리고 막기¦Bring down, hold back¦下ろして防ぐ¦下送与阻止¦Bajar y frenar
+꽃병은 맨 아랫줄까지 내려보내야 해요. 꽃병 아래의 꽃을 없애면 내려와요.¦Vases must reach the bottom row. Clear the flowers below and they drop.¦花びんはいちばん下の段まで運びます。下の花を消すと落ちてきます。¦花瓶必须送到最底行。消除它下方的花朵就会下落。¦Las vasijas deben llegar a la fila de abajo. Elimina las flores que tienen debajo y caerán.
+가시는 한 수마다 한 칸씩 번져요. 옆에서 꽃을 이으면 사라지고, 그 수에는 번지지 않아요.¦Thorns spread one cell each move. Match beside one to clear it, and nothing spreads that move.¦トゲは1手ごとに1マス広がります。となりで花をつなげると消え、その手では広がりません。¦荆棘每步蔓延一格。在旁边消除花朵就能清除它，那一步也不会蔓延。¦Las espinas avanzan una casilla por jugada. Si unes flores a su lado, desaparecen y en esa jugada no avanzan.
+가시가 보이면 무엇보다 먼저 치우세요. 내버려 두면 판이 금세 좁아져요.¦When you see thorns, clear them first. Left alone, they soon eat up the board.¦トゲを見つけたら、何よりも先に片づけましょう。放っておくと盤面がすぐせまくなります。¦看到荆棘请优先清除。放着不管，棋盘很快就会变小。¦Si ves espinas, quítalas antes que nada. Si las dejas, enseguida se comen el tablero.
+단계를 깨는 요령¦How to beat levels¦ステージ攻略のコツ¦通关技巧¦Cómo superar niveles
+점수보다 목표¦Goals before points¦スコアより目標¦目标优先于得分¦Objetivos antes que puntos
+모험에서는 점수보다 목표가 먼저예요. 큰 연쇄보다 목표에 닿는 작은 이음이 나을 때가 많아요.¦In Adventure, goals come before points. A small match that helps a goal often beats a big chain.¦冒険ではスコアより目標が先です。大きな連鎖より、目標に届く小さなひと手がよいことも多いです。¦冒险中目标比得分重要。一次有助于目标的小消除，往往胜过大连锁。¦En la aventura, los objetivos van antes que los puntos. Una unión pequeña que ayude suele valer más que una gran cadena.
+처음 몇 수는 특수 꽃을 모으고, 목표가 손에 닿을 때 한꺼번에 터뜨리세요.¦Spend the first few moves building special flowers, then set them all off when the goal is in reach.¦最初の数手で特別な花をためて、目標が近づいたら一気に弾けさせましょう。¦前几步先积攒特殊花朵，等目标触手可及时一起引爆。¦Dedica las primeras jugadas a crear flores especiales y actívalas juntas cuando tengas cerca el objetivo.
+남은 수는 마지막 러쉬에서 모두 특수 꽃으로 바뀌어요. 일찍 끝낼수록 별이 많아져요.¦Leftover moves all become special flowers in the last rush. Finish early for more stars.¦残った手数は、ラストラッシュですべて特別な花に変わります。早く終えるほど星が増えます。¦剩余步数会在最后冲刺中全部变成特殊花朵。越早完成，星星越多。¦Las jugadas que sobran se convierten en flores especiales en el último rush. Cuanto antes acabes, más estrellas.
+구석과 가장자리는 손이 잘 닿지 않아요. 그쪽 서리와 바위부터 치우면 끝이 편해요.¦Corners and edges are hard to reach. Clear frost and rocks there first and the ending gets easier.¦すみやはしは手が届きにくい場所です。そこの霜や岩から片づけると、終盤が楽になります。¦角落和边缘不容易触及。先清除那里的冰霜和岩石，后面就轻松了。¦Las esquinas y los bordes cuestan más. Empieza por la escarcha y las rocas de ahí y el final será más fácil.
+겨루기에서 이기기¦Winning duels¦対戦で勝つ¦赢得对决¦Ganar duelos
+겨루기에서는 모두에게 똑같은 꽃이 쏟아져요. 이기고 지는 것은 눈과 손에 달렸어요.¦In a duel everyone gets exactly the same flowers. It all comes down to your eyes and hands.¦対戦では全員に同じ花が降ってきます。勝負を決めるのは目と手です。¦对决中，所有人得到的花朵完全相同。胜负全看眼力和手速。¦En un duelo todos reciben las mismas flores. Todo depende de la vista y las manos.
+끝나기 10초 전에는 아껴 둔 특수 꽃을 모두 터뜨리세요. 이제 어떤 꽃도 겁나지 않을 거예요!¦In the last 10 seconds, set off every special flower you’ve saved. You’re ready for any rival now!¦残り10秒になったら、とっておいた特別な花を全部弾けさせましょう。もうどんな相手もこわくありません！¦最后10秒，把攒下的特殊花朵全部引爆。现在你不必害怕任何对手了！¦En los últimos 10 segundos, activa todas las flores especiales que hayas guardado. ¡Ya no temerás a nadie!
+강의를 마쳤어요!¦Lesson complete!¦レッスン修了！¦课程完成！¦¡Lección completada!
+다음 강의¦Next lesson¦次のレッスン¦下一课¦Siguiente lección
+마치기¦Finish¦終える¦完成¦Terminar
+다음¦Next¦次へ¦下一步¦Siguiente
+판 다시 놓기¦Reset board¦盤面を戻す¦重置棋盘¦Reiniciar
+보여 주기¦Show me¦お手本を見る¦演示¦Mostrar
+잘했어요!¦Well done!¦よくできました！¦做得好！¦¡Muy bien!
+다시¦Retry¦やり直す¦重试¦Reintentar
+문제 {0}¦Puzzle {0}¦問題 {0}¦第{0}题¦Problema {0}
+정답!¦Solved!¦正解！¦正确！¦¡Correcto!
+맞았어요!¦That’s it!¦その通り！¦答对了！¦¡Eso es!
+목록¦List¦一覧¦列表¦Lista
+다음 문제¦Next puzzle¦次の問題¦下一题¦Siguiente
+다른 길이 있어요. 다시 해 보세요.¦There’s another way. Try again.¦別の手があります。もう一度どうぞ。¦还有别的走法，再试一次。¦Hay otra forma. Prueba de nuevo.
+두 수 만에 {0:을/를} 만들어 보세요.¦Make this in two moves: {0}¦2手で{0}を作ってください。¦请在两步内做出{0}。¦Crea esto en dos jugadas: {0}
+한 수로 {0:을/를} 만들어 보세요.¦Make this in one move: {0}¦1手で{0}を作ってください。¦请用一步做出{0}。¦Crea esto en una jugada: {0}
+문제집¦Puzzles¦問題集¦题库¦Problemas
+{0}개 가운데 {1}개를 풀었어요.¦Solved {1} of {0}.¦{0}問中{1}問を解きました。¦共{0}题，已解{1}题。¦Resueltos: {1} de {0}.
+두 수 문제¦Two-move puzzles¦2手の問題¦两步题¦En dos jugadas
+한 수 문제¦One-move puzzles¦1手の問題¦一步题¦En una jugada
+코인이 모자라요. 단계를 깨면 코인을 얻어요.¦Not enough coins. Clear levels to earn more.¦コインが足りません。ステージをクリアするともらえます。¦金币不足。通关即可获得金币。¦No tienes monedas suficientes. Supera niveles para ganar más.
+3개 사기¦Buy 3¦3個買う¦购买3个¦Comprar 3
+가진 코인 {0}¦You have {0} coins¦所持コイン {0}¦持有金币 {0}¦Tienes {0} monedas
+첫걸음¦First steps¦はじめの一歩¦第一步¦Primer paso
+첫 단계를 깼어요¦Cleared the first level¦最初のステージをクリア¦通过第一关¦Superaste el primer nivel
+100단계를 모두 깼어요¦Cleared all 100 levels¦全100ステージをクリア¦通过全部100关¦Superaste los 100 niveles
+별 수집가¦Star collector¦星コレクター¦集星者¦Coleccionista de estrellas
+별을 100개 모았어요¦Collected 100 stars¦星を100個集めた¦收集100朵星¦Reuniste 100 estrellas
+온 하늘의 별¦Every star in the sky¦満天の星¦满天繁星¦Todas las estrellas
+별을 300개 모았어요¦Collected 300 stars¦星を300個集めた¦收集了300颗星星¦Reuniste 300 estrellas
+꽃을 1000개 이었어요¦Matched 1,000 flowers¦花を1000個つなげた¦消除1000朵花¦Uniste 1000 flores
+꽃을 2만 개 이었어요¦Matched 20,000 flowers¦花を2万個つなげた¦消除2万朵花¦Uniste 20 000 flores
+바람의 손길¦Gentle breeze¦そよ風の手¦微风手¦Manos de brisa
+바람꽃을 100개 만들었어요¦Made 100 breeze flowers¦そよ風の花を100個作った¦制造100朵微风花¦Creaste 100 flores brisa
+폭발 전문가¦Blast expert¦爆発の専門家¦爆破专家¦Experto en explosiones
+폭죽꽃을 50개 만들었어요¦Made 50 burst flowers¦花火の花を50個作った¦制造50朵爆竹花¦Creaste 50 flores bomba
+무지개꽃을 30개 만들었어요¦Made 30 rainbow flowers¦虹の花を30個作った¦制造30朵彩虹花¦Creaste 30 flores arcoíris
+특수 꽃끼리 50번 합쳤어요¦Combined special flowers 50 times¦特別な花を50回合体させた¦合并特殊花朵50次¦Combinaste flores especiales 50 veces
+연쇄 다섯¦Chain of five¦5連鎖¦五连锁¦Cadena de cinco
+한 번에 다섯 번 이어졌어요¦Reached a 5-chain¦5連鎖を達成¦达成5连锁¦Lograste una cadena de 5
+연쇄 아홉¦Chain of nine¦9連鎖¦九连锁¦Cadena de nueve
+한 번에 아홉 번 이어졌어요¦Reached a 9-chain¦9連鎖を達成¦达成9连锁¦Lograste una cadena de 9
+러쉬를 30번 터뜨렸어요¦Triggered Rush 30 times¦ラッシュを30回起こした¦触发30次冲刺¦Activaste Rush 30 veces
+번개 같은 60초¦Sixty electric seconds¦電光石火の60秒¦闪电60秒¦60 segundos eléctricos
+60초 러쉬에서 10만 점을 넘겼어요¦Passed 100,000 in 60s Rush¦60秒ラッシュで10万点を突破¦60秒冲刺突破10万分¦Superaste 100 000 en Rush 60 s
+끈기의 클래식¦Classic endurance¦ねばりのクラシック¦经典耐力¦Resistencia clásica
+클래식에서 20만 점을 넘겼어요¦Passed 200,000 in Classic¦クラシックで20万点を突破¦经典模式突破20万分¦Superaste 200 000 en Clásico
+첫 승¦First win¦初勝利¦首胜¦Primera victoria
+겨루기에서 이겼어요¦Won a duel¦対戦で勝った¦赢得一次对决¦Ganaste un duelo
+일곱 상대를 모두 이겼어요¦Beat every rival¦7人全員に勝った¦击败全部七位对手¦Venciste a los siete rivales
+멀리서도¦Long distance¦遠くても¦千里之外¦A distancia
+멀리 있는 사람과 겨뤘어요¦Played someone online¦離れた人と対戦した¦与远方的人对战¦Jugaste en línea con alguien
+나란히¦Side by side¦となり同士¦并肩¦Codo con codo
+한 기기에서 둘이 겨뤘어요¦Played two on one device¦1台でふたり対戦した¦同一台设备双人对战¦Jugasteis dos en un dispositivo
+이레 동안¦Seven days¦七日間¦七日之约¦Siete días
+오늘의 도전을 7일 이어 갔어요¦Kept a 7-day daily streak¦今日の挑戦を7日続けた¦每日挑战连续7天¦Racha de 7 días en el reto diario
+강의를 모두 들었어요¦Finished every lesson¦全レッスンを修了¦学完所有课程¦Terminaste todas las lecciones
+눈썰미¦Sharp eye¦するどい目¦好眼力¦Vista aguda
+문제를 60개 풀었어요¦Solved 60 puzzles¦問題を60問解いた¦解开60道题¦Resolviste 60 problemas
+새 배지¦New badge¦新しいバッジ¦新徽章¦Nueva insignia
+내 기록¦My records¦自分の記録¦我的记录¦Mis récords
+끝낸 판¦Games¦プレイ回数¦已玩局数¦Partidas
+모은 별¦Stars¦集めた星¦星星¦Estrellas
+색마다 이은 꽃¦Flowers by colour¦色ごとの花¦各色花朵¦Flores por color
+배지 {0} / {1}¦Badges {0} / {1}¦バッジ {0} / {1}¦徽章 {0} / {1}¦Insignias {0} / {1}
+기록 내보내기¦Export records¦記録を書き出す¦导出记录¦Exportar récords
+기록 가져오기¦Import records¦記録を読み込む¦导入记录¦Importar récords
+기록을 가져왔어요¦Records imported¦記録を読み込みました¦已导入记录¦Récords importados
+블룸러쉬 기록 파일이 아니에요¦That isn’t a Bloom Rush records file¦ブルームラッシュの記録ファイルではありません¦这不是花朵冲刺的记录文件¦Ese archivo no es de Bloom Rush
+달빛¦Moonlight¦月光¦月光¦Luz de luna
+황금¦Gold¦黄金¦黄金¦Oro
+비취¦Jade¦ひすい¦翡翠¦Jade
+보라¦Violet¦すみれ¦紫罗兰¦Violeta
+쓰는 중¦In use¦使用中¦使用中¦En uso
+고르기¦Choose¦選ぶ¦选择¦Elegir
+코인은 놀면서 모아요. 돈으로 사는 것은 없어요.¦You earn coins by playing. Nothing here costs real money.¦コインは遊んで集めます。お金で買うものはありません。¦金币靠玩游戏获得，没有任何付费项目。¦Las monedas se ganan jugando. Aquí nada cuesta dinero real.
+도구¦Tools¦道具¦道具¦Herramientas
+{0}개 있음¦Have {0}¦{0}個所持¦持有{0}个¦Tienes {0}
+배경¦Backgrounds¦背景¦背景¦Fondos
+모험 말고 다른 놀이에 쓰여요. 그 세계에 닿으면 저절로 열려요.¦Used in modes other than Adventure. Each unlocks by itself when you reach that world.¦冒険以外のモードで使われます。その世界に着くと自動で開きます。¦用于冒险以外的模式。到达该世界后会自动解锁。¦Se usan en los modos que no son Aventura. Se desbloquean solos al llegar a ese mundo.
+그때그때¦Automatic¦おまかせ¦自动¦Automático
+판 테두리¦Board frame¦盤面のふち¦棋盘边框¦Marco del tablero
+언어¦Language¦言語¦语言¦Idioma
+내 이름¦My name¦名前¦我的名字¦Mi nombre
+내 꽃¦My flower¦自分の花¦我的花朵¦Mi flor
+소리¦Sound¦サウンド¦声音¦Sonido
+효과음¦Effects¦効果音¦音效¦Efectos
+음악¦Music¦音楽¦音乐¦Música
+놀이¦Gameplay¦プレイ¦游戏¦Juego
+저절로 귀띔¦Automatic hints¦自動ヒント¦自动提示¦Pistas automáticas
+한동안 멈춰 있으면 둘 곳을 알려 줘요¦Shows a move when you pause for a while¦しばらく止まっていると動かせる所を教えます¦停顿一会儿后提示可走的位置¦Muestra una jugada si te detienes un rato
+진동¦Vibration¦振動¦振动¦Vibración
+지원하는 기기에서 손맛을 더해요¦Adds a little kick on supported devices¦対応する端末で手ごたえを加えます¦在支持的设备上增强手感¦Añade respuesta táctil en dispositivos compatibles
+차분한 화면¦Calmer screen¦おだやかな画面¦平静画面¦Pantalla tranquila
+흔들림과 번쩍임을 줄여요¦Less shaking and flashing¦ゆれと点滅をおさえます¦减少晃动和闪烁¦Menos sacudidas y destellos
+만든 재료¦Credits¦クレジット¦制作素材¦Créditos
+손님{0}¦Guest {0}¦ゲスト{0}¦访客{0}¦Invitado {0}
+지금은 한 판이 진행 중이에요. 끝나면 함께할 수 있어요.¦A game is in progress. You can join when it ends.¦いま対戦中です。終わったら参加できます。¦正在进行一局，结束后即可加入。¦Hay una partida en curso. Podrás entrar cuando termine.
+다른 사람이 끝나기를 기다려요¦Waiting for the others to finish¦ほかの人が終わるのを待っています¦正在等待其他人完成¦Esperando a que terminen los demás
+파랑 편 승리!¦Blue team wins!¦青チームの勝ち！¦蓝队获胜！¦¡Gana el equipo azul!
+빨강 편 승리!¦Red team wins!¦赤チームの勝ち！¦红队获胜！¦¡Gana el equipo rojo!
+결과¦Results¦結果¦结果¦Resultados
+대단해요!¦Amazing!¦すごい！¦太厉害了！¦¡Increíble!
+으악!¦Yikes!¦うわー！¦哎呀！¦¡Ay!
+한 판 더!¦One more!¦もう一戦！¦再来一局！¦¡Otra más!
+살살해 주세요¦Go easy on me¦お手やわらかに¦手下留情¦Ten piedad
+아깝다!¦So close!¦おしい！¦好可惜！¦¡Casi!
+시작해요!¦Let’s start!¦始めよう！¦开始吧！¦¡Empecemos!
+주소 QR 코드¦QR code for the link¦リンクのQRコード¦链接二维码¦Código QR del enlace
+자리를 찾고 있어요…¦Finding the room…¦部屋を探しています…¦正在寻找房间…¦Buscando la sala…
+주소 복사¦Copy link¦リンクをコピー¦复制链接¦Copiar enlace
+보내기¦Send¦送る¦发送¦Enviar
+이 주소를 연 사람이 모두 이 방에 모여요. 가입은 필요 없고, 기기끼리 바로 이어지므로 상대 기기에 내 인터넷 주소(IP)가 보일 수 있어요.¦Everyone who opens this link joins this room. No sign-up needed. Devices connect directly, so other players’ devices may see your IP address.¦このリンクを開いた人が全員この部屋に集まります。登録は不要です。端末どうしが直接つながるため、相手の端末に自分のIPアドレスが見えることがあります。¦打开此链接的人都会进入这个房间，无需注册。设备之间直接连接，因此对方设备可能会看到你的IP地址。¦Todos los que abran este enlace entran en esta sala. No hace falta registrarse. Los dispositivos se conectan directamente, así que los demás podrían ver tu dirección IP.
+주소를 복사했어요. 메신저에 붙여 넣어 보내세요.¦Link copied. Paste it into a message.¦リンクをコピーしました。メッセージに貼り付けて送ってください。¦链接已复制，粘贴到聊天中发送吧。¦Enlace copiado. Pégalo en un mensaje.
+주소를 길게 눌러 복사하세요.¦Press and hold the link to copy it.¦リンクを長押ししてコピーしてください。¦请长按链接复制。¦Mantén pulsado el enlace para copiarlo.
+같이 블룸러쉬 한 판 해요!¦Let’s play Bloom Rush together!¦一緒にブルームラッシュで遊ぼう！¦一起来玩花朵冲刺吧！¦¡Juguemos juntos a Bloom Rush!
+아직 연결되지 않아요. 인터넷이나 회사 방화벽을 확인해 보세요.¦Still not connected. Check your internet or a work firewall.¦まだつながりません。インターネットや会社のファイアウォールを確認してください。¦仍未连接。请检查网络或公司防火墙。¦Aún no hay conexión. Revisa tu internet o el cortafuegos de tu trabajo.
+방을 여는 중이에요…¦Opening the room…¦部屋を開いています…¦正在打开房间…¦Abriendo la sala…
+{0}명이 모였어요¦{0} players here¦{0}人が集まりました¦已有{0}人¦Hay {0} jugadores
+방이 열렸어요. 아래 주소를 보내 보세요.¦The room is open. Send the link below.¦部屋が開きました。下のリンクを送ってください。¦房间已打开，把下面的链接发给朋友吧。¦La sala está abierta. Envía el enlace de abajo.
+파랑 편¦Blue team¦青チーム¦蓝队¦Equipo azul
+빨강 편¦Red team¦赤チーム¦红队¦Equipo rojo
+다른 편으로¦Switch team¦チームを替える¦换队¦Cambiar de equipo
+따로따로¦Solo¦個人戦¦各自为战¦Individual
+두 편으로¦Two teams¦2チーム¦两队¦Dos equipos
+컴퓨터¦Bots¦コンピューター¦电脑¦Bots
+컴퓨터 실력¦Bot level¦強さ¦电脑水平¦Nivel de los bots
+쉬움¦Easy¦弱い¦简单¦Fácil
+보통¦Normal¦普通¦普通¦Normal
+어려움¦Hard¦強い¦困难¦Difícil
+최강¦Expert¦最強¦最强¦Experto
+컴퓨터와 먼저 시작하기¦Start with bots¦コンピューターと始める¦先和电脑开始¦Empezar con bots
+d:소개¦Match bright blossoms and let petals fly. A 100-level garden adventure and duels with friends.¦色あざやかな花をつなげて、花びらを舞わせるパズル。100ステージの花園と友だち対戦。¦连接绚丽花朵，让花瓣飞舞。100关花园冒险，还能与好友对战。¦Une flores radiantes y haz volar los pétalos. Un jardín de 100 niveles y duelos con amigos.
+장미¦Rose¦バラ¦玫瑰¦Rosa
+나리¦Lily¦ユリ¦百合¦Lirio
+해바라기¦Sunflower¦ヒマワリ¦向日葵¦Girasol
+클로버¦Clover¦クローバー¦四叶草¦Trébol
+도라지꽃¦Balloon flower¦キキョウ¦桔梗¦Campanilla
+튤립¦Tulip¦チューリップ¦郁金香¦Tulipán
+벚꽃¦Cherry blossom¦桜¦樱花¦Flor de cerezo
+로즈¦Rosie¦ローズ¦小玫¦Rosi
+n:나리¦Lily¦リリー¦小百¦Lili
+써니¦Sunny¦サニー¦小葵¦Sol
+클로¦Clo¦クロ¦小叶¦Clo
+모닝¦Glory¦モーニ¦小牵¦Campi
+튤리¦Tully¦チュリ¦小郁¦Tuli
+체리¦Cherry¦サクラ¦小樱¦Ceri
+벚꽃 언덕¦Cherry Hill¦桜の丘¦樱花山坡¦Colina de cerezos
+눈꽃 정원¦Snowy Garden¦雪の花園¦雪花庭院¦Jardín nevado
+해바라기 들판¦Sunflower Fields¦ひまわり畑¦向日葵田野¦Campo de girasoles
+연꽃 연못¦Lotus Pond¦蓮の池¦莲花池塘¦Estanque de lotos
+달빛 꽃밭¦Moonlit Meadow¦月夜の花畑¦月光花田¦Prado a la luz de la luna
+덩굴 보내기¦Send vines¦つるを送る¦发送藤蔓¦Enviar enredaderas
+덩굴 {0}개가 날아왔어요!¦{0} {0#vine#vines} incoming!¦つるが{0}本のびてきた！¦飞来{0}根藤蔓！¦¡Llegan {0} {0#enredadera#enredaderas}!
+특수 꽃을 만들면 상대를 덩굴로 방해해요.¦Making special flowers tangles your rival in vines.¦特別な花を作ると、つるで相手をじゃまできます。¦制造特殊花朵可用藤蔓干扰对手。¦Al crear flores especiales enredas a tu rival.
+서리, 바위, 덩굴¦Frost, rocks, vines¦霜、岩、つる¦冰霜、岩石、藤蔓¦Escarcha, rocas y enredaderas
+덩굴에 묶인 꽃은 밀 수 없어요. 옆의 꽃을 밀어 함께 이으면 덩굴이 풀려요.¦Flowers tangled in vines can’t be swiped. Move a neighbour to match them and the vines let go.¦つるがからんだ花は動かせません。となりの花を動かして一緒につなげると、つるがほどけます。¦被藤蔓缠住的花朵不能滑动。移动旁边的花朵与它相连，藤蔓就会松开。¦Las flores enredadas no se pueden deslizar. Mueve una vecina para unirlas y se soltarán.
+덩굴을 보내고 견디기¦Sending and surviving vines¦つるを送る、しのぐ¦发送与化解藤蔓¦Enviar enredaderas y resistirlas
+특수 꽃을 만들거나 세 번 넘게 연쇄하면 상대의 꽃에 덩굴이 걸려요. 무지개꽃은 세 배로 세요.¦Making special flowers or chains of three or more tangles your rival’s flowers. A rainbow flower counts triple.¦特別な花を作るか3連鎖以上すると、相手の花につるがからみます。虹の花は3倍の強さです。¦制造特殊花朵或达成三次以上连锁，就会缠住对手的花朵。彩虹花效果是三倍。¦Crear flores especiales o hacer cadenas de tres o más enreda las flores de tu rival. Una flor arcoíris vale por tres.
+덩굴이 날아오면 당황하지 말고, 덩굴 꽃 둘 옆에 자유로운 꽃 하나를 밀어 넣어 한꺼번에 푸세요.¦When vines arrive, stay calm. Slide a free flower next to two tangled ones and free them together.¦つるがのびてきてもあわてずに。つるのからんだ花2つの横に自由な花を1つ入れて、まとめてほどきましょう。¦藤蔓飞来时别慌。把一朵自由的花滑到两朵被缠的花旁边，一起解开。¦Cuando lleguen enredaderas, calma: desliza una flor libre junto a dos enredadas y suéltalas a la vez.
+저는 모닝이에요. 1분이면 배울 수 있어요. 함께해 볼까요?¦I’m Glory. You can learn this in a minute. Shall we?¦モーニです。1分で覚えられますよ。一緒にやってみませんか？¦我是小牵。一分钟就能学会，一起来试试吧？¦Soy Campi. Se aprende en un minuto. ¿Lo probamos?
+조각 하나를 파내요¦Digs out one piece¦ピースを1つ掘り出します¦挖走一个方块¦Saca una pieza
+파낼 조각을 누르세요¦Tap the piece to dig out¦掘り出すピースをタップ¦点一下要挖走的方块¦Toca la pieza que quieras sacar
+봄 언덕을 넘어¦Over the spring hill¦春の丘を越えて¦翻过春天的山坡¦Tras la colina
+벚꽃 언덕을 모두 지났어요¦Finished Cherry Hill¦桜の丘を踏破¦走完樱花山坡¦Terminaste Colina de cerezos
+눈길을 지나¦Through the snow¦雪道を抜けて¦穿过雪路¦A través de la nieve
+눈꽃 정원을 모두 지났어요¦Finished Snowy Garden¦雪の花園を踏破¦走完雪花庭院¦Terminaste Jardín nevado
+햇살 아래¦In the sunshine¦日ざしの下で¦阳光之下¦Bajo el sol
+해바라기 들판을 모두 지났어요¦Finished Sunflower Fields¦ひまわり畑を踏破¦走完向日葵田野¦Terminaste Campo de girasoles
+물 위의 꽃¦Flowers on the water¦水の上の花¦水上之花¦Flores sobre el agua
+연꽃 연못을 모두 지났어요¦Finished Lotus Pond¦蓮の池を踏破¦走完莲花池塘¦Terminaste Estanque de lotos
+달밤의 끝¦End of the moonlit night¦月夜の果て¦月夜尽头¦El final de la noche
+꽃 산더미¦Mountain of flowers¦花の山¦花山¦Montaña de flores
+꽃 천 개¦A thousand flowers¦花千個¦千朵花¦Mil flores
+일곱 꽃을 넘어¦All seven rivals¦七つの花を越えて¦战胜七花¦Las siete flores
+꽃 박사¦Flower scholar¦お花博士¦花朵博士¦Doctor en flores
+무지갯빛¦All the colours¦虹の輝き¦彩虹之光¦Arcoíris
+나의 정원¦My Garden¦わたしの庭¦我的花园¦Mi jardín
+꽃말 도감¦Flower Book¦花言葉図鑑¦花语图鉴¦Libro de flores
+꽃다발¦Bouquet¦花束¦花束¦Ramo
+오늘의 선물¦Today’s gift¦今日のプレゼント¦今日礼物¦Regalo de hoy
+정원 사진¦Garden photo¦庭の写真¦花园照片¦Foto del jardín
+새 소품!¦New item!¦新しい飾り！¦有新装饰！¦¡Algo nuevo!
+새 카드!¦New card!¦新しいカード！¦有新卡片！¦¡Nueva carta!
+별로 정원을 꾸며요. 놓은 소품을 누르면 모양을 바꿀 수 있어요.¦Decorate your garden with stars. Tap an item to change its style.¦星で庭を飾りましょう。置いた飾りを押すとデザインを変えられます。¦用星星装点花园。点一下装饰就能换样式。¦Decora tu jardín con estrellas. Toca un adorno para cambiar su estilo.
+정원이 완성됐어요! 소품을 눌러 모양을 바꿔 보세요.¦Your garden is complete! Tap an item to change its style.¦庭が完成しました！飾りを押してデザインを変えてみてください。¦花园完成了！点一下装饰换个样式吧。¦¡Tu jardín está completo! Toca un adorno para cambiar su estilo.
+별이 {0}개 더 필요해요. 모험에서 별을 모아 오세요!¦You need {0} more stars. Earn them in Adventure!¦星があと{0}個必要です。冒険で集めてきてください！¦还差{0}颗星星。去冒险里收集吧！¦Te faltan {0} estrellas. ¡Consíguelas en Aventura!
+모양 {0}¦Style {0}¦デザイン{0}¦样式{0}¦Estilo {0}
+정원에 놓기¦Place it¦庭に置く¦放进花园¦Colocar
+이 모양으로¦Use this style¦このデザインにする¦用这个样式¦Usar este estilo
+{0:을/를} 놓았어요!¦Placed: {0}!¦{0}を置きました！¦放好了{0}！¦¡Colocado: {0}!
+그림으로 저장했어요¦Saved as an image¦画像として保存しました¦已存为图片¦Guardado como imagen
+{0}의 정원¦{0}’s Garden¦{0}の庭¦{0}的花园¦El jardín de {0}
+제 정원 구경하실래요?¦Come and see my garden!¦わたしの庭を見に来ませんか？¦来看看我的花园吧！¦¡Ven a ver mi jardín!
+꽃을 많이 이을수록 꽃말 카드가 피어나요.¦Match more of a flower to open its cards.¦花をたくさんそろえると、花言葉カードが開きます。¦连得越多，花语卡片就开得越多。¦Une más flores para abrir sus cartas.
+활짝 피었어요¦In full bloom¦満開です¦已盛开¦En plena flor
+새 꽃말 카드! 코인 {0}개를 받았어요¦New flower cards! You got {0} coins¦新しい花言葉カード！コインを{0}枚もらいました¦新的花语卡片！获得{0}枚金币¦¡Cartas nuevas! Recibes {0} monedas
+k:뜨거운 사랑¦Burning love¦熱い愛¦炽热的爱¦Amor ardiente
+k:당당한 자신감¦Bold confidence¦堂々とした自信¦从容自信¦Confianza plena
+k:당신만 바라볼게요¦I only have eyes for you¦あなただけを見つめます¦眼里只有你¦Solo tengo ojos para ti
+k:찾아온 행운¦Luck has found you¦訪れた幸運¦好运来临¦La suerte te encontró
+k:한결같은 마음¦A faithful heart¦誠実な心¦始终如一的心¦Un corazón fiel
+k:변치 않는 사랑¦Everlasting love¦変わらぬ愛¦不变的爱¦Amor eterno
+k:새로운 시작¦A new beginning¦新しい始まり¦新的开始¦Un nuevo comienzo
+망설이지 말고 마음을 전해 보세요.¦Don’t wait. Tell them how you feel.¦ためらわず、気持ちを伝えてみてください。¦别犹豫，把心意说出来吧。¦No lo dudes: di lo que sientes.
+있는 그대로의 당신이 가장 멋져요.¦You are at your best just as you are.¦ありのままのあなたが一番素敵です。¦真实的你最迷人。¦Tal como eres, eres genial.
+언제나 밝은 쪽을 보는 마음이에요.¦A heart that always turns to the light.¦いつも明るいほうを向く心です。¦一颗永远朝向光明的心。¦Un corazón que siempre mira hacia la luz.
+작은 행운이 오늘 당신 곁에 있어요.¦A little luck is with you today.¦小さな幸運が今日あなたのそばにいます。¦小小的好运今天就在你身边。¦Hoy te acompaña un poco de suerte.
+꾸준한 당신의 하루가 참 예뻐요.¦Your steady days are beautiful.¦こつこつ重ねるあなたの毎日が素敵です。¦你踏实过好的每一天都很美。¦Tus días constantes son preciosos.
+오래 볼수록 더 깊어지는 마음이에요.¦A feeling that deepens with time.¦見つめるほど深まる気持ちです。¦越相处越深的心意。¦Un cariño que crece con el tiempo.
+짧아도 눈부신 순간을 놓치지 마세요.¦Don’t miss the brief, dazzling moments.¦短くてもまぶしい瞬間を逃さないで。¦别错过短暂而耀眼的瞬间。¦No te pierdas los instantes breves y brillantes.
+꽃 고르기¦Pick flowers¦花を選ぶ¦选花¦Elige flores
+하나 빼기¦Remove one¦1本減らす¦去掉一朵¦Quitar una
+포장지¦Wrapping¦ラッピング¦包装纸¦Papel
+건넬 말¦Message¦メッセージ¦留言¦Mensaje
+선물하기¦Send it¦贈る¦送出去¦Regalar
+꽃은 아홉 송이까지 담을 수 있어요¦A bouquet holds up to nine flowers¦花は9本まで入れられます¦最多可放九朵花¦Caben hasta nueve flores
+b:고마워요¦Thank you¦ありがとう¦谢谢你¦Gracias
+b:사랑해요¦I love you¦大好きです¦我爱你¦Te quiero
+b:축하해요¦Congratulations¦おめでとう¦恭喜你¦Felicidades
+b:보고 싶어요¦I miss you¦会いたいです¦想你了¦Te echo de menos
+b:힘내세요¦You can do it¦応援しています¦加油¦Ánimo
+b:생일 축하해요¦Happy birthday¦お誕生日おめでとう¦生日快乐¦Feliz cumpleaños
+하루쯤 쉬어도 괜찮아요. 다음 선물에서 이어져요.¦Missing a day is fine. You carry on from the next gift.¦1日休んでも大丈夫。次のプレゼントから続きます。¦休息一天也没关系，下次接着领。¦Si faltas un día, no pasa nada: sigues con el próximo regalo.
+선물 받기¦Open gift¦受け取る¦领取礼物¦Abrir regalo
+코인 {0}개¦{0} coins¦コイン{0}枚¦{0}枚金币¦{0} monedas
+{0} 받았어요!¦You got: {0}¦{0}を受け取りました！¦收到{0}！¦Recibes: {0}
+작은 정원¦Little garden¦小さな庭¦小花园¦Jardincito
+정원에 소품을 5개 놓았어요¦Placed 5 garden items¦庭に飾りを5個置きました¦在花园放了5件装饰¦Colocaste 5 adornos en el jardín
+꿈의 정원¦Dream garden¦夢の庭¦梦想花园¦Jardín de ensueño
+정원을 모두 꾸몄어요¦Decorated the whole garden¦庭をすべて飾りました¦装点好了整座花园¦Decoraste todo el jardín
+꽃말 박사¦Flower scholar¦花言葉博士¦花语博士¦Experto en flores
+꽃말 카드를 모두 열었어요¦Opened every flower card¦花言葉カードをすべて開きました¦打开了所有花语卡片¦Abriste todas las cartas
+y:꽃밭¦Flower bed¦花壇¦花圃¦Arriate
+y:우체통¦Mailbox¦郵便受け¦信箱¦Buzón
+y:벤치¦Bench¦ベンチ¦长椅¦Banco
+y:가로등¦Lamp¦街灯¦路灯¦Farola
+y:고양이¦Cat¦ねこ¦小猫¦Gato
+y:꽃 아치¦Flower arch¦花のアーチ¦花拱门¦Arco de flores
+y:새집¦Birdhouse¦巣箱¦鸟屋¦Casa de pájaros
+y:그네¦Swing¦ブランコ¦秋千¦Columpio
+y:분수¦Fountain¦噴水¦喷泉¦Fuente
+y:티 테이블¦Tea table¦ティーテーブル¦茶桌¦Mesa de té
+y:토끼¦Rabbit¦うさぎ¦小兔子¦Conejo
+y:연못¦Pond¦池¦池塘¦Estanque
+y:꽃수레¦Flower cart¦花の荷車¦花车¦Carro de flores
+y:울타리¦Fence¦さく¦栅栏¦Valla
+y:꽃나무¦Blossom tree¦花の木¦花树¦Árbol en flor
+y:정자¦Gazebo¦あずまや¦凉亭¦Cenador
+y:열기구¦Hot-air balloon¦気球¦热气球¦Globo
+y:무지개¦Rainbow¦虹¦彩虹¦Arcoíris
+소리 켜기¦Sound on¦音を出す¦打开声音¦Activar sonido
+소리 끄기¦Sound off¦音を消す¦关闭声音¦Silenciar
+광고 보고 +5수¦Watch ad: +5 moves¦広告を見て+5手¦看广告 +5步¦Ver anuncio: +5 jugadas
+15초 더 하기¦15 more seconds¦あと15秒続ける¦再玩15秒¦15 segundos más
+광고 보고 +15초¦Watch ad: +15 s¦広告を見て+15秒¦看广告 +15秒¦Ver anuncio: +15 s
+부스터¦Booster¦ブースター¦强化¦Potenciador
+충전하기¦Get it¦チャージする¦获取¦Conseguir
+광고 보고 충전¦Watch ad to get it¦広告を見てチャージ¦看广告获取¦Ver anuncio y conseguir
+꽃바람¦Petal gust¦花風¦花风¦Ráfaga
+가로 한 줄과 세로 한 줄을 모두 쓸어요¦Sweeps a whole row and a whole column¦横1列と縦1列をまとめて消します¦扫清一整行和一整列¦Barre una fila y una columna enteras
+꽃바람 부스터 1개 충전!¦1 Petal gust ready!¦花風ブースターを1個チャージ！¦花风强化已就绪！¦¡1 Ráfaga lista!
+꽃폭탄¦Flower bomb¦花爆弾¦花朵炸弹¦Bomba floral
+누른 자리 둘레 아홉 칸을 터뜨려요¦Bursts the nine tiles around your tap¦押した場所のまわり9マスを弾けさせます¦引爆点击处周围九格¦Estalla las nueve casillas alrededor
+꽃폭탄 부스터 1개 충전!¦1 Flower bomb ready!¦花爆弾ブースターを1個チャージ！¦花朵炸弹已就绪！¦¡1 Bomba floral lista!
+꽃물결¦Flower wave¦花の波¦花浪¦Ola de flores
+같은 꽃을 모두 모아 터뜨려요¦Bursts every flower of that kind¦同じ花をすべて弾けさせます¦引爆所有同种花朵¦Estalla todas las flores iguales
+꽃물결 부스터 1개 충전!¦1 Flower wave ready!¦花の波ブースターを1個チャージ！¦花浪强化已就绪！¦¡1 Ola de flores lista!
+보상 획득!¦Reward!¦ごほうび獲得！¦获得奖励！¦¡Recompensa!
+불러오는 중…¦Loading…¦読み込み中…¦加载中…¦Cargando…
+광고를 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.¦The ad could not load. Please try again soon.¦広告を読み込めませんでした。少し後でもう一度お試しください。¦广告加载失败，请稍后再试。¦No se pudo cargar el anuncio. Inténtalo de nuevo en un momento.
+끝까지 보면 보상을 받을 수 있어요.¦Watch to the end to get the reward.¦最後まで見るとごほうびがもらえます。¦看完即可获得奖励。¦Míralo hasta el final para recibir la recompensa.
+이번 판의 부스터를 모두 썼어요¦No boosters left this round¦この回のブースターは使い切りました¦本局强化已用完¦No quedan potenciadores en esta partida
+둘 곳이 많은 새 판이에요¦A fresh board full of moves¦動かせる場所の多い新しい盤面です¦全新棋盘，处处可走¦Tablero nuevo lleno de jugadas
+터뜨릴 자리를 누르세요¦Tap where to use it¦使う場所を押してください¦点击要使用的位置¦Toca dónde usarlo
+부스터 고르기¦Choose a booster¦ブースターを選ぶ¦选择强化¦Elige un potenciador
+이번 판에 {0}번 더 쓸 수 있어요¦{0} left this round¦この回はあと{0}回使えます¦本局还可使用{0}次¦Quedan {0} en esta partida
+남은 수 +{0}¦+{0} moves¦残り手数 +{0}¦剩余步数 +{0}¦+{0} jugadas
+남은 시간 +{0}초¦+{0} seconds¦残り時間 +{0}秒¦剩余时间 +{0}秒¦+{0} segundos
+최고 기록까지 {0}점¦{0} points from your best¦最高記録まで{0}点¦距最高纪录还差{0}分¦A {0} puntos de tu récord
+조금 더 하면 기록이 더 높아져요¦Keep going and raise your record¦もう少し続けると記録が伸びます¦再玩一会儿，纪录更高¦Sigue un poco más y sube tu récord
+여기까지 하기¦Stop here¦ここで終わる¦到此为止¦Terminar aquí
+꾸미기¦Decorate¦飾る¦装点¦Decorar
+내 방¦My Room¦わたしの部屋¦我的房间¦Mi cuarto
+선물길¦Gift trail¦プレゼントの道¦礼物之路¦Ruta de regalos
+앞 책¦Previous book¦前の巻¦上一卷¦Libro anterior
+다음 책¦Next book¦次の巻¦下一卷¦Libro siguiente
+v:첫 꽃길¦First Blooms¦はじまりの花道¦初见花径¦Primeras flores
+v:이슬 정원¦Dewdrop Garden¦しずくの庭¦露珠花园¦Jardín del rocío
+v:나비 골짜기¦Butterfly Vale¦蝶の谷¦蝴蝶谷¦Valle mariposa
+v:꿀벌 마을¦Honeybee Village¦ミツバチの村¦蜜蜂村¦Aldea de abejas
+v:유리 온실¦Glasshouse¦ガラスの温室¦玻璃温室¦Invernadero
+v:라벤더 들녘¦Lavender Fields¦ラベンダー畑¦薰衣草田¦Campos de lavanda
+v:은방울 숲¦Lily Bell Woods¦スズランの森¦铃兰森林¦Bosque de muguet
+v:별꽃 언덕¦Starflower Hill¦星花の丘¦星花山丘¦Colina estrella
+v:수국 섬¦Hydrangea Isle¦アジサイの島¦绣球岛¦Isla de hortensias
+v:장미 궁전¦Rose Palace¦バラの宮殿¦玫瑰宫殿¦Palacio de rosas
+v:바람 계곡¦Windy Valley¦風の谷¦微风山谷¦Valle del viento
+v:구름 정원¦Cloud Garden¦雲の庭¦云朵花园¦Jardín de nubes
+v:노을 들판¦Sunset Meadow¦夕焼けの野原¦晚霞原野¦Prado del ocaso
+v:오로라 뜰¦Aurora Court¦オーロラの庭¦极光庭院¦Patio aurora
+v:비밀의 화원¦Secret Garden¦秘密の花園¦秘密花园¦Jardín secreto
+v:무지개 섬¦Rainbow Isle¦虹の島¦彩虹岛¦Isla arcoíris
+v:달맞이 호수¦Moonview Lake¦月見の湖¦望月湖¦Lago de la luna
+v:요정의 숲¦Fairy Woods¦妖精の森¦精灵森林¦Bosque de hadas
+v:은하 정원¦Galaxy Garden¦銀河の庭¦银河花园¦Jardín galaxia
+v:영원의 꽃밭¦Everlasting Bloom¦永遠の花畑¦永恒花海¦Flores eternas
+y:둥근 러그¦Round rug¦丸いラグ¦圆地毯¦Alfombra
+y:포근한 침대¦Cozy bed¦ふかふかベッド¦温馨小床¦Cama
+y:벽지¦Wallpaper¦壁紙¦墙纸¦Papel pintado
+y:커튼¦Curtains¦カーテン¦窗帘¦Cortinas
+y:스탠드¦Floor lamp¦スタンド¦落地灯¦Lámpara
+y:찻상¦Tea table¦お茶のテーブル¦小茶几¦Mesita de té
+y:꽃 액자¦Flower frames¦花の額縁¦花朵画框¦Cuadros
+y:큰 화분¦Potted plant¦大きな鉢植え¦大盆栽¦Planta
+y:소파¦Sofa¦ソファ¦沙发¦Sofá
+y:꼬마전구¦Fairy lights¦豆電球¦小彩灯¦Lucecitas
+y:화장대¦Vanity¦ドレッサー¦梳妆台¦Tocador
+y:책장¦Bookshelf¦本棚¦书架¦Estantería
+y:아기 고양이¦Kitten¦子ねこ¦小奶猫¦Gatito
+y:곰인형¦Teddy bear¦くまのぬいぐるみ¦泰迪熊¦Osito
+y:축음기¦Gramophone¦蓄音機¦留声机¦Gramófono
+y:벽난로¦Fireplace¦暖炉¦壁炉¦Chimenea
+y:그네 의자¦Hanging chair¦ハンギングチェア¦吊篮椅¦Silla colgante
+y:피아노¦Grand piano¦グランドピアノ¦三角钢琴¦Piano de cola
+y:침대 휘장¦Bed canopy¦ベッドの天蓋¦床幔¦Dosel
+y:샹들리에¦Chandelier¦シャンデリア¦水晶吊灯¦Candelabro
+y:어항¦Aquarium¦水槽¦水族箱¦Acuario
+y:빛나는 장미¦Glowing rose¦光るバラ¦发光玫瑰¦Rosa luminosa
+이어하기권¦Extra-moves ticket¦続けるチケット¦续玩券¦Vale de jugadas
+꽃바람, 꽃폭탄, 꽃물결 가운데 하나를 골라 써요¦Pick a gust, a bomb or a wave¦花風、花爆弾、花の波から1つ選んで使います¦花风、花朵炸弹、花浪任选其一¦Elige ráfaga, bomba u ola
+수가 모자랄 때 5수를 더 둬요¦Adds 5 moves when you run out¦手数が足りないとき5手増えます¦步数用完时再加5步¦Añade 5 jugadas cuando se acaban
+코인¦Coins¦コイン¦金币¦Monedas
+집 열쇠¦House key¦家の鍵¦小屋钥匙¦Llave de casa
+정원의 집에 들어가 내 방을 꾸밀 수 있어요¦Step inside the cottage and decorate your room¦庭の家に入って、部屋を飾れます¦可以走进花园小屋布置房间¦Entra en la casita y decora tu cuarto
+{0}단계 기념 유리돔¦Level {0} keepsake dome¦ステージ{0}の記念ドーム¦第{0}关纪念玻璃罩¦Cúpula del nivel {0}
+기념 유리돔¦Keepsake dome¦記念ドーム¦纪念玻璃罩¦Cúpula de recuerdo
+내 방 선반에 저절로 놓여요¦It appears on your room shelf¦部屋の棚に自動で飾られます¦会自动摆上房间的架子¦Aparece en la repisa de tu cuarto
+내 방에만 놓는 특별 소품¦A special piece for your room¦部屋だけの特別な飾り¦房间专属特别装饰¦Pieza especial para tu cuarto
+선물 {0}개가 기다려요¦{0} gifts are waiting¦プレゼントが{0}個待っています¦有{0}份礼物等着你¦{0} regalos te esperan
+{0}단계 선물¦Level {0} gift¦ステージ{0}の贈り物¦第{0}关礼物¦Regalo del nivel {0}
+10단계 선물¦Level 10 gift¦ステージ10で¦第10关礼物¦Nivel 10
+선물 상자 열기¦Open the gift box¦プレゼント箱を開ける¦打开礼物盒¦Abrir la caja
+상자를 눌러 열어 보세요¦Tap the box to open it¦箱を押して開けてください¦点一下盒子打开¦Toca la caja para abrirla
+고마워요!¦Thank you!¦ありがとう！¦谢谢！¦¡Gracias!
+정말 대단해요! 아주 특별한 선물이에요¦Incredible! A very special gift¦本当にすごいです！とても特別な贈り物です¦太了不起了！这是特别的礼物¦¡Increíble! Un regalo muy especial
+축하해요! 큰 선물이에요¦Congratulations! A big gift¦おめでとう！大きな贈り物です¦恭喜！这是份大礼¦¡Felicidades! Un gran regalo
+다음 선물까지 {0}단계¦{0} levels to the next gift¦次の贈り物まで{0}ステージ¦距下份礼物还有{0}关¦{0} niveles para el regalo
+받을 선물이 {0}개 있어요!¦{0} gifts to open!¦受け取れる贈り物が{0}個！¦有{0}份礼物可领！¦¡{0} regalos por abrir!
+선물 {0}개 받기¦Open {0} gifts¦{0}個受け取る¦领取{0}份礼物¦Abrir {0} regalos
+10단계마다 선물, 50, 100, 500, 1000단계에는 더 큰 선물이 있어요.¦A gift every 10 levels, and bigger ones at 50, 100, 500 and 1000.¦10ステージごとに贈り物。50、100、500、1000ではもっと大きな贈り物があります。¦每10关有礼物，50、100、500、1000关更丰厚。¦Un regalo cada 10 niveles y otros mayores en el 50, 100, 500 y 1000.
+{0}단계 남음¦{0} to go¦あと{0}ステージ¦还差{0}关¦Faltan {0}
+깜짝 선물!¦Surprise gift!¦サプライズ！¦惊喜礼物！¦¡Sorpresa!
+벌써 40분이 지났어요. 물 한 잔 마시고 쉬어 갈까요? 여기까지 모두 저장됐어요.¦You’ve played for 40 minutes. How about some water and a break? Everything is saved.¦もう40分たちました。お水を飲んでひと休みしませんか？ここまですべて保存されています。¦已经玩了40分钟，喝口水歇一歇吧？进度都已保存。¦Llevas 40 minutos. ¿Un vaso de agua y un descanso? Todo está guardado.
+쉬어 가기 알림¦Break reminder¦休憩のお知らせ¦休息提醒¦Aviso de descanso
+40분 넘게 놀면 쉬어 가자고 알려 줘요¦Suggests a break after 40 minutes¦40分以上遊ぶと休憩をすすめます¦玩超过40分钟会提醒休息¦Sugiere una pausa tras 40 minutos
+집 안으로¦Go inside¦家の中へ¦进屋¦Entrar
+정원으로¦To the garden¦庭へ¦去花园¦Al jardín
+10단계를 깨면 집 열쇠를 선물로 받아요¦Clear level 10 to get the house key¦ステージ10をクリアすると家の鍵がもらえます¦通过第10关可获得小屋钥匙¦Supera el nivel 10 para conseguir la llave
+별로 방을 꾸며요. 특별 소품은 단계 선물로 받아요.¦Decorate your room with stars. Special pieces come as level gifts.¦星で部屋を飾りましょう。特別な飾りはステージの贈り物です。¦用星星布置房间。特别装饰来自关卡礼物。¦Decora tu cuarto con estrellas. Las piezas especiales son regalos de nivel.
+방이 완성됐어요! 소품을 눌러 모양을 바꿔 보세요.¦Your room is complete! Tap an item to change its style.¦部屋が完成しました！飾りを押してデザインを変えてみてください。¦房间完成了！点一下装饰换个样式吧。¦¡Tu cuarto está completo! Toca un adorno para cambiar su estilo.
+선물¦Gift¦贈り物¦礼物¦Regalo
+{0}단계까지 가면 선물로 받아요¦Reach level {0} to receive this¦ステージ{0}で贈り物としてもらえます¦到达第{0}关即可获赠¦Llega al nivel {0} para recibirlo
+방에 놓기¦Place it¦部屋に置く¦放进房间¦Colocar
+{0}의 방¦{0}’s Room¦{0}の部屋¦{0}的房间¦El cuarto de {0}
+제 방 구경하실래요?¦Come and see my room!¦わたしの部屋を見に来ませんか？¦来看看我的房间吧！¦¡Ven a ver mi cuarto!
+꽃다발 카드 만들기¦Make a bouquet card¦花束カードを作る¦制作花束卡片¦Crear tarjeta de ramo
+별의 강¦River of stars¦星の川¦星河¦Río de estrellas
+별을 3000개 모았어요¦Collected 3000 stars¦星を3000個集めました¦收集了3000颗星星¦Reuniste 3000 estrellas
+오백 송이 길¦Five hundred blooms¦五百輪の道¦五百朵之路¦Quinientas flores
+500단계를 깼어요¦Cleared level 500¦ステージ500をクリア¦通过第500关¦Superaste el nivel 500
+천 번의 봄¦A thousand springs¦千回の春¦千次春天¦Mil primaveras
+1000단계를 깼어요¦Cleared level 1000¦ステージ1000をクリア¦通过第1000关¦Superaste el nivel 1000
+영원의 정원사¦Eternal gardener¦永遠の庭師¦永恒园丁¦Jardinera eterna
+2000단계를 모두 깼어요¦Cleared all 2000 levels¦全2000ステージをクリア¦通过全部2000关¦Superaste los 2000 niveles
+포근한 내 방¦My cozy room¦ぬくもりの部屋¦温馨小屋¦Mi rincón
+방에 소품을 10개 놓았어요¦Placed 10 room items¦部屋に飾りを10個置きました¦在房间放了10件装饰¦Colocaste 10 piezas en el cuarto
+모아 둔 부스터 쓰기¦Use a saved booster¦ためたブースターを使う¦使用已存强化¦Usar potenciador guardado
+새 소품 놓으러 가기¦Go decorate¦新しい飾りを置きに行く¦去放新装饰¦Ir a decorar
+선물 열기¦Open gift¦贈り物を開ける¦打开礼物¦Abrir regalo
+응원 +{0}수! 이번엔 할 수 있어요¦Cheer +{0} moves! You can do it¦応援 +{0}手！今度はできます¦加油 +{0}步！这次一定行¦¡Ánimo +{0} jugadas! Tú puedes
+이어하기권 쓰기 ({0}개)¦Use a ticket ({0} left)¦チケットを使う（{0}枚）¦使用续玩券（{0}张）¦Usar vale ({0})
